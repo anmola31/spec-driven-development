@@ -22,6 +22,7 @@ specs/
 │   ├── et2-bfa-flow.md                          # ET2 Browser First Approach flow
 │   ├── proctorta-flow.md                        # ProctorTA Level 5 (zero API) flow
 │   ├── plugin-flow.md                           # Chrome extension flow
+│   ├── mobile-flow.md                           # Flutter mobile onboarding + verification + monitoring route flow
 │   ├── canvas-lti-flow.md                       # Canvas LTI 1.1/1.3, scopes, new quizzes
 │   ├── d2l-lti-flow.md                          # D2L LTI + Valence API flow
 │   ├── blackboard-lti-flow.md                   # Blackboard LTI + REST API flow
@@ -37,6 +38,7 @@ specs/
 
 - **Debugging a student flow?** → Read the relevant flow doc first, then trace the specific code path
 - **Adding a feature to an LMS integration?** → Read the LMS-specific flow doc for context
+- **Debugging mobile app onboarding/routing?** → `flows/mobile-flow.md`
 - **Understanding config cascade?** → `client-onboarding-and-config-cascade.md`
 - **Need an API endpoint?** → `backend/api-reference.md`
 - **Need a model name?** → `backend/models-overview.md`

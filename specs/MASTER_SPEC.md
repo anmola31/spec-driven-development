@@ -31,6 +31,7 @@ Main Proctoring Flows:
 - ET2 App Only Flow
 - ET2 BFA Flow
 - Plugin
+- Mobile
 
 ---
 
@@ -101,6 +102,19 @@ Defines how new institutions and configurations are created.
 
 ---
 
+## Mobile Flow
+
+Keywords:
+mobile, flutter, qr, dual cam, cvm, offline mobile, mobile monitoring, preverification
+
+Spec:
+specs/flows/mobile-flow.md
+
+Description:
+Defines the mobile onboarding, QR validation, pre-verification scans, and post-scan monitoring route selection.
+
+---
+
 # AI Instructions
 
 When a request references:
@@ -108,6 +122,7 @@ When a request references:
 - a flow
 - LMS integration
 - ET1/ET2/BFA
+- mobile
 - onboarding
 - proctoring
 
